@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 18" width="960" height="18" role="presentation">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#F59E0B" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .flow { stroke-dasharray: 18 10; animation: divFlow 3.5s linear infinite; }
+      @keyframes divFlow { from { stroke-dashoffset: 56; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <path d="M 20 9 Q 120 2, 220 9 T 420 9 T 620 9 T 820 9 T 940 9" fill="none" stroke="url(#divGrad)" stroke-width="2" class="flow"/>
+</svg>

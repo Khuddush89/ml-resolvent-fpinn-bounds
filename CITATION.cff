@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "ml-resolvent-fpinn-bounds: Sharp Mittag–Leffler Resolvent Inequalities and Certified Error Bounds for fPINNs"
+message: "If you use this software or the accompanying inequalities in your research, please cite this work."
+type: software
+authors:
+  - family-names: Khuddush
+    given-names: Mahammad
+    affiliation: "Department of Mathematics, Vignan's Institute of Information Technology (Autonomous), Visakhapatnam, India; School of Sciences, Woxsen University, Hyderabad, India"
+keywords:
+  - mittag-leffler-function
+  - caputo-fractional-derivative
+  - fractional-differential-equations
+  - physics-informed-neural-networks
+  - a-posteriori-error-bounds
+  - optimal-recovery
+  - interval-arithmetic
+  - riemann-zeta-function
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-10"
+repository-code: "https://github.com/Khuddush89/ml-resolvent-fpinn-bounds"
